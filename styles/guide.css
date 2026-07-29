@@ -14,14 +14,25 @@
     font-weight: 700;
   }
 
+  .latin,
+  dt {
+    color: var(--accent-dark);
+    font-weight: 700;
+  }
+
+  span[lang],
+  legend,
+  blockquote p {
+    font-style: italic;
+  }
+
   .family-list {
     margin: var(--space-2) 0 0;
     padding: 0;
-    list-style: none;
   }
 
-  .family-list li + li {
-    margin-block-start: var(--space-3);
+  dt {
+    margin-block-start: var(--space-2);
   }
 
   .family-card {
@@ -35,8 +46,58 @@
     margin-block-end: var(--space-1);
   }
 
-  .tasted-list {
-    margin-block: 0;
+  dt + dd {
+    padding: 0.2em 0 0.8em 1em;
+    border-inline-start: 0.15em solid var(--panel-strong);
+  }
+
+  #warning {
+    padding: var(--space-2);
+    border: var(--border);
+    font-weight: 700;
+  }
+
+  blockquote {
+    margin: var(--space-2) 0;
+    padding: var(--space-2);
+    border-inline-start: var(--rule);
+    background: var(--panel);
+  }
+
+  blockquote footer {
+    margin-block-start: var(--space-1);
+    color: var(--accent-dark);
+    font-size: var(--text-s);
+  }
+
+  form > * + * {
+    margin-block-start: var(--space-2);
+  }
+
+  fieldset {
+    margin: 0;
+    padding: var(--space-2);
+    border: var(--border);
+  }
+
+  fieldset label {
+    display: block;
+    margin-block-start: var(--space-1);
+  }
+
+  input {
+    margin: 0.4rem 0.25rem 0.7rem 0;
+    color: inherit;
+    font: inherit;
+  }
+
+  [type="text"] {
+    width: min(100%, 18rem);
+    min-height: 2.5rem;
+    padding: 0.4em;
+    border: var(--border);
+    background: var(--paper);
+    color: var(--ink);
   }
 
   .fresh-transition {

@@ -29,67 +29,116 @@
 
   <main>
     <article>
-      <h1>A Short Guide to Cheese</h1>
-      <p class="byline">by The CSE Cheese Society. Last updated January 2026.</p>
-      <p>Cheese is one of humanity's oldest prepared foods. People have made it for at least 7,000 years, long before written history. At its core, cheese is simple: milk, salt, cultures, and rennet. Time and technique do the rest.</p>
+      <hgroup>
+        <h1>A Short Guide to Cheese</h1>
+        <p class="byline">by The CSE Cheese Society. Last updated <time datetime="2026-01">January 2026</time>.</p>
+      </hgroup>
 
-      <section aria-labelledby="what-is-cheese">
-        <h2 id="what-is-cheese">What Is Cheese, Really?</h2>
-        <p>Cheese begins when milk separates into curds and whey. The curds are pressed, salted, and aged. Every variable matters: the animal, the season, the cave, the patience of the maker. Change one and you get a different cheese. This is why a single recipe has produced thousands of distinct varieties.</p>
-        <p>The word "cheese" comes from the Latin caseus, which also gives us the word "casein," the main milk protein.</p>
+      <p>
+        Cheese is one of humanity's oldest prepared foods. People have made it
+        for at least 7,000 years, long before written history. At its core,
+        cheese is simple: milk, salt, cultures, and rennet. Time and technique
+        do the rest.
+      </p>
+
+      <section>
+        <h2>What Is Cheese, Really?</h2>
+        <p>
+          Cheese begins when milk separates into curds and whey. The curds are
+          pressed, salted, and aged. Every variable matters: the animal, the
+          season, the cave, the patience of the maker. Change one and you get a
+          different cheese. This is why a single recipe has produced thousands
+          of distinct varieties.
+        </p>
+        <p>
+          The word <q>cheese</q> comes from the Latin
+          <span class="latin" lang="la">caseus</span>, which also gives us the
+          word <q>casein</q>, the main milk protein.
+        </p>
       </section>
 
-      <section aria-labelledby="families">
-        <h2 id="families">Famous Families of Cheese</h2>
-        <ul class="family-list">
-          <li>
+      <section>
+        <h2>Famous Families of Cheese</h2>
+        <dl class="family-list">
+          <dt>
             <a class="family-card" href="fresh.html">
               <img class="fresh-transition" src="../images/cheese-fresh.svg" alt="Fresh cheese with a soft white surface.">
-              <strong>Fresh cheeses</strong>
+              <span>Fresh</span>
             </a>
-            <p>Fresh cheeses are young and mild. They include mozzarella, ricotta, and chevre. Eat these within days.</p>
-          </li>
-          <li>
+          </dt>
+          <dd>Young and mild: mozzarella, ricotta, and chevre. Eat these within days.</dd>
+
+          <dt>
             <a class="family-card" href="soft.html">
               <img class="soft-transition" src="../images/cheese-soft.svg" alt="Soft-ripened cheese with a white bloomy rind.">
-              <strong>Soft-ripened cheeses</strong>
+              <span>Soft-ripened</span>
             </a>
-            <p>Soft-ripened cheeses grow a white bloomy rind. Brie and Camembert are the classic examples. The rind is edible and you should eat it.</p>
-          </li>
-          <li>
+          </dt>
+          <dd>
+            These grow a white bloomy rind. Brie and Camembert are the
+            classic examples. The rind is edible and you should eat it.
+          </dd>
+
+          <dt>
             <a class="family-card" href="blue.html">
               <img class="blue-transition" src="../images/cheese-blue.svg" alt="Blue cheese wedge with blue-green veins.">
-              <strong>Blue cheeses</strong>
+              <span>Blue</span>
             </a>
-            <p>Blue cheeses are veined with Penicillium roqueforti. Roquefort, Gorgonzola, and Stilton lead this family. They are salty, sharp, and divisive.</p>
-          </li>
-          <li>
+          </dt>
+          <dd>
+            Veined with <span class="latin" lang="la">Penicillium roqueforti</span>.
+            Roquefort, Gorgonzola, and Stilton lead this family. They are salty,
+            sharp, and divisive.
+          </dd>
+
+          <dt>
             <a class="family-card" href="hard.html">
               <img class="hard-transition" src="../images/cheese-hard.svg" alt="Hard cheese wedge with a firm golden paste.">
-              <strong>Hard cheeses</strong>
+              <span>Hard</span>
             </a>
-            <p>Hard cheeses are aged for months or years. Parmigiano-Reggiano, aged Gouda, and Comte reward the wait with crystals of crunch and deep, nutty flavor.</p>
-          </li>
-        </ul>
+          </dt>
+          <dd>
+            Aged for months or years. Parmigiano-Reggiano, aged Gouda, and
+            Comte reward the wait with crystals of crunch and deep, nutty flavor.
+          </dd>
+        </dl>
       </section>
 
-      <section aria-labelledby="caution">
-        <h2 id="caution">A Word of Caution</h2>
-        <p><strong>Warning:</strong> The American product known as "processed cheese food" is, at best, distantly related to cheese. Read the label.</p>
+      <section>
+        <h2>A Word of Caution</h2>
+        <p id="warning">
+          Warning: The American product known as <q>processed cheese food</q> is,
+          at best, distantly related to cheese. Read the label.
+        </p>
         <blockquote>
-          <p>As the writer Clifton Fadiman put it, cheese is milk's leap toward immortality.</p>
+          <p>Cheese is milk's leap toward immortality.</p>
+          <footer>attributed to Clifton Fadiman</footer>
         </blockquote>
       </section>
 
-      <section aria-labelledby="try-it">
-        <h2 id="try-it">Try It Yourself</h2>
-        <p>Which of these have you tasted?</p>
-        <ul class="tasted-list">
-          <li>Brie</li>
-          <li>Roquefort</li>
-          <li>Aged Gouda</li>
-        </ul>
-        <p>Tell us your favorite cheese and we will add it to the guide.</p>
+      <section>
+        <h2>Try It Yourself</h2>
+        <form>
+          <fieldset>
+            <legend>Which of these have you tasted?</legend>
+            <label>
+              <input type="checkbox" name="tasted-brie" value="brie">
+              Brie
+            </label>
+            <label>
+              <input type="checkbox" name="tasted-roquefort" value="roquefort">
+              Roquefort
+            </label>
+            <label>
+              <input type="checkbox" name="tasted-aged-gouda" value="aged-gouda">
+              Aged Gouda
+            </label>
+          </fieldset>
+
+          <label for="favorite-cheese">Tell us your favorite cheese:</label>
+          <input id="favorite-cheese" name="favorite-cheese" type="text" placeholder="e.g. Comte">
+          <button class="button" type="submit">Add it to the guide</button>
+        </form>
       </section>
     </article>
   </main>
