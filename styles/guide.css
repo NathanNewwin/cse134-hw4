@@ -1,0 +1,57 @@
+@layer page {
+  main {
+    max-width: var(--measure);
+    margin-inline: auto;
+    padding: clamp(var(--space-2), 5vw, var(--space-4));
+  }
+
+  article > * + * {
+    margin-block-start: var(--space-2);
+  }
+
+  .byline {
+    color: var(--accent-dark);
+    font-weight: 700;
+  }
+
+  .family-list {
+    margin: var(--space-2) 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .family-list li + li {
+    margin-block-start: var(--space-3);
+  }
+
+  .family-card {
+    display: block;
+    padding-block: var(--space-1);
+  }
+
+  .family-card img {
+    display: block;
+    width: min(12rem, 70vw);
+    margin-block-end: var(--space-1);
+  }
+
+  .tasted-list {
+    margin-block: 0;
+  }
+
+  .fresh-transition {
+    view-transition-name: cheese-fresh;
+  }
+
+  .soft-transition {
+    view-transition-name: cheese-soft;
+  }
+
+  .blue-transition {
+    view-transition-name: cheese-blue;
+  }
+
+  .hard-transition {
+    view-transition-name: cheese-hard;
+  }
+}

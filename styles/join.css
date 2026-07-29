@@ -1,0 +1,96 @@
+@layer page {
+  body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100svh;
+  }
+
+  main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: clamp(var(--space-2), 5vw, var(--space-4));
+  }
+
+  .join-card {
+    width: min(100%, 42rem);
+    padding: clamp(var(--space-2), 4vw, var(--space-3));
+    border: var(--border);
+    background: var(--panel);
+  }
+
+  .join-card > * + * {
+    margin-block-start: var(--space-2);
+  }
+
+  form > * + * {
+    margin-block-start: var(--space-2);
+  }
+
+  label,
+  fieldset {
+    display: block;
+  }
+
+  label,
+  legend {
+    font-weight: 700;
+  }
+
+  input,
+  select {
+    width: 100%;
+    min-height: 2.75rem;
+    margin-block-start: 0.25rem;
+    padding: 0.5rem;
+    border: var(--border);
+    background: var(--paper);
+    color: var(--ink);
+  }
+
+  fieldset {
+    margin: 0;
+    padding: var(--space-1);
+    border: var(--border);
+  }
+
+  .checkbox-list {
+    margin-block-start: var(--space-1);
+  }
+
+  .checkbox-list label {
+    display: flex;
+    align-items: center;
+    gap: var(--space-1);
+    font-weight: 400;
+  }
+
+  .checkbox-list input {
+    width: auto;
+    min-height: auto;
+    margin: 0;
+  }
+
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-1);
+  }
+
+  dialog {
+    width: min(34rem, calc(100vw - 2rem));
+    padding: var(--space-2);
+    border: var(--border);
+    background: var(--paper);
+    color: var(--ink);
+  }
+
+  dialog::backdrop {
+    background: rgb(0 0 0 / 0.45);
+  }
+
+  dialog > * + * {
+    margin-block-start: var(--space-2);
+  }
+}

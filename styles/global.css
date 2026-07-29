@@ -1,0 +1,91 @@
+/* Reset, type, and color only. Layout lives in site.css and page CSS. */
+
+@layer reset, base;
+
+@layer reset {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  body,
+  h1,
+  h2,
+  h3,
+  p,
+  figure,
+  blockquote,
+  dl,
+  dd {
+    margin: 0;
+  }
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+  }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: var(--text-m);
+    line-height: 1.55;
+  }
+
+  h1,
+  h2,
+  h3,
+  legend {
+    color: var(--ink);
+    line-height: 1.15;
+  }
+
+  h1 {
+    font-size: var(--text-xl);
+  }
+
+  h2 {
+    font-size: var(--text-l);
+  }
+
+  h3,
+  legend {
+    font-size: 1.125rem;
+    font-weight: 700;
+  }
+
+  a {
+    color: var(--accent-dark);
+    text-decoration-color: var(--accent);
+    text-decoration-thickness: var(--underline-width);
+    text-underline-offset: 0.16em;
+  }
+
+  a:hover {
+    color: var(--ink);
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+  }
+
+  button,
+  input,
+  select,
+  textarea,
+  summary,
+  a {
+    border-radius: 0.25rem;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 3px;
+  }
+}

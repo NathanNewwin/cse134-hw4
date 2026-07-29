@@ -1,0 +1,52 @@
+@layer page {
+  main {
+    max-width: var(--measure);
+    margin-inline: auto;
+    padding: clamp(var(--space-2), 5vw, var(--space-4));
+  }
+
+  article > * + * {
+    margin-block-start: var(--space-2);
+  }
+
+  .history-figure {
+    float: left;
+    width: min(14rem, 45vw);
+    margin: 0 var(--space-2) var(--space-1) 0;
+    padding: var(--space-2);
+    border: var(--border);
+    background: var(--panel);
+  }
+
+  .history-figure img {
+    display: block;
+    width: 100%;
+  }
+
+  .board {
+    clear: both;
+    padding-block-start: var(--space-2);
+  }
+
+  details {
+    border-block-start: var(--border);
+    padding-block: var(--space-1);
+  }
+
+  summary {
+    cursor: pointer;
+    font-weight: 700;
+  }
+
+  details p {
+    margin-block-start: var(--space-1);
+  }
+
+  @media (max-width: 520px) {
+    .history-figure {
+      float: none;
+      width: 100%;
+      margin-inline-end: 0;
+    }
+  }
+}
